@@ -1,0 +1,1 @@
+python .\main.py --in-root "C:\Users\Programming\Documents\iclinic\nyelvesites\hu" --out-root "C:\Users\Programming\Documents\iclinic\nyelvesites\fr" --in-suffix hu.json --out-suffix fr.json
